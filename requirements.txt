@@ -1,0 +1,7 @@
+pandas 
+numpy 
+seaborn 
+matplotlib 
+scikit-learn
+pandas-profiling==3.6.6 
+pydantic==1.10.12
